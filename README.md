@@ -28,7 +28,7 @@ None.
 - uses: fabasoad/setup-depscan-action@v1
   with:
     # (Optional) depscan version. Defaults to the latest version.
-    version: "6.1.0"
+    version: "7.0.0"
     # (Optional) If "false" skips installation if depscan is already installed.
     # If "true" installs depscan in any case. Defaults to "false".
     force: "false"
@@ -61,7 +61,7 @@ jobs:
       - uses: actions/checkout@v6
       - uses: fabasoad/setup-depscan-action@v1
       - name: Run CLI
-        run: depscan --version
+        run: depscan version
 ```
 
 ## Contributions

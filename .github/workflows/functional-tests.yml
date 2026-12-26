@@ -78,7 +78,7 @@ jobs:
             "${{ steps.setup-depscan.outputs.installed }}" \
             "true"
       - name: Print version
-        run: depscan --version
+        run: depscan --version 2>/dev/null || depscan version
   setup-depscan-in-container:
     name: Setup depscan in container
     needs: [get-versions]
@@ -110,7 +110,7 @@ jobs:
             "${{ steps.setup-depscan.outputs.installed }}" \
             "true"
       - name: Print version
-        run: depscan --version
+        run: depscan --version 2>/dev/null || depscan version
   test-force:
     name: Test force
     runs-on: ubuntu-latest
